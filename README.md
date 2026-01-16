@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Noodle Restaurant QR Menu
+
+A production-ready, mobile-optimized digital menu web app powered by Next.js and Google Sheets.
+
+## Features
+- 📱 **Mobile First**: Optimized for QR scanning.
+- 🎨 **Modern Design**: Clean interface with Light/Dark mode.
+- ⚡ **Dynamic Data**: Fetches menu items directly from Google Sheets.
+- 🚀 **Fast**: Built with Next.js App Router and caching strategies.
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+- Node.js 18+ installed.
+- A Google Cloud Project with Sheets API enabled.
 
+### 1. Installation
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Configure Environment
+1. Copy the example environment file variables (see `GOOGLE_SHEETS_SETUP.md`).
+2. Create `.env.local`:
+   ```env
+   GOOGLE_SHEETS_ID=...
+   GOOGLE_SERVICE_ACCOUNT_EMAIL=...
+   GOOGLE_PRIVATE_KEY=...
+   ```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Run Locally
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) with your browser.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deployment
+This app is ready to be deployed on [Vercel](https://vercel.com).
+1. Push code to GitHub.
+2. Import project in Vercel.
+3. Add the Environment Variables in Vercel settings.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Documentation
+- [Google Sheets Setup](./GOOGLE_SHEETS_SETUP.md)
